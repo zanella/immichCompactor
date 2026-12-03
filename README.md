@@ -39,8 +39,9 @@ Set up the linter git hook, run this ONCE:
 
 # How to build and run
 
-- Run build.sh
-- `docker run --rm -p 8080:8080 -v immich-compactor-data:/data immich-compactor`
+- Run: `./build.sh`
+- Then: `docker run --rm -p 8080:8080 -v immich-compactor-data:/data immich-compactor`
+- On your browser, open: http://localhost:8080/
 
 # Build native
 
